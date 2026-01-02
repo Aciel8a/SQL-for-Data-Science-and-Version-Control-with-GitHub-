@@ -1,0 +1,23 @@
+Documentación de Jupyter
+
+	https://docs.jupyter.org/en/latest/
+	
+	Guías y tutoriales oficiales exhaustivos
+
+	Lo mejor para empezar con los conceptos básicos de Jupyter
+
+SQLAlchemy
+	
+	https://www.sqlalchemy.org/
+	
+	Conjunto de herramientas SQL y biblioteca de mapeo relacional de objetos (ORM) para Python
+
+	Útil para interacciones avanzadas con bases de datos
+
+Notebooks de Kaggle
+
+	https://www.kaggle.com/code
+
+	Ejemplos de análisis SQL reales
+
+	Notebooks de Jupyter compartidos por la comunidad
